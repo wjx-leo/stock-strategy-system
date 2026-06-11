@@ -1,0 +1,41 @@
+# ============================================================
+# 股票策略验证、回测与模拟交易系统 - Python 依赖清单
+# ============================================================
+
+# --- Web 框架与服务器 ---
+fastapi>=0.104.0
+uvicorn[standard]>=0.24.0
+python-multipart>=0.0.6
+
+# --- 数据库 ---
+sqlalchemy>=2.0.0
+aiosqlite>=0.19.0
+
+# --- 数据验证与序列化 ---
+pydantic>=2.0.0
+pydantic-settings>=2.0.0
+
+# --- 认证与安全 ---
+python-jose[cryptography]>=3.3.0
+passlib[bcrypt]>=1.7.4
+
+# --- 行情数据源 ---
+mootdx>=0.7.0
+
+# --- 数据处理与技术指标 ---
+pandas>=2.0.0
+numpy>=1.24.0
+stockstats>=0.6.0
+
+# --- 网络请求 ---
+requests>=2.31.0
+httpx>=0.25.0
+
+# --- WebSocket 支持 ---
+websockets>=12.0
+
+# --- 定时任务 ---
+apscheduler>=3.10.0
+
+# --- 日志 ---
+loguru>=0.7.0

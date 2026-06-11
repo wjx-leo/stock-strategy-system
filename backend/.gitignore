@@ -1,0 +1,47 @@
+# ============================================================
+# 后端项目 Git 忽略配置
+# ============================================================
+
+# Python 虚拟环境
+venv/
+.venv/
+env/
+.env/
+
+# Python 缓存
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+
+# 构建产物
+build/
+dist/
+*.egg-info/
+*.egg
+
+# SQLite 数据库文件
+*.db
+*.sqlite
+*.sqlite3
+
+# 日志文件
+logs/
+*.log
+
+# 环境变量文件
+.env
+.env.local
+
+# 本地数据缓存
+data/cache/
+
+# IDE 配置
+.idea/
+.vscode/
+*.swp
+*.swo
+
+# 系统文件
+.DS_Store
+Thumbs.db

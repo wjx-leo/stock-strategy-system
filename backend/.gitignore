@@ -42,6 +42,9 @@ data/cache/
 *.swp
 *.swo
 
+# 自定义策略文件（不上传）
+app/strategies/
+
 # 系统文件
 .DS_Store
 Thumbs.db
